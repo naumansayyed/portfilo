@@ -1,0 +1,61 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+div{
+    border-radius: 20px;
+}
+
+#parent{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    width: 100vw;
+}
+
+#child1{
+    position: relative;
+    width: 250px;
+    height: 400px;
+    background-color: red;
+    transform: rotate(45deg);
+    transition: transform 0.5s;
+}
+
+#child1:hover{
+    z-index: 2;
+    transform: rotate(0deg);
+}
+
+#child2{
+    position: relative;
+    left: -150px;
+    width: 250px;
+    height: 400px;
+    background-color: green;
+     transform: rotate(45deg);
+     transition: transform 0.5s;
+}
+
+#child2:hover{
+    z-index: 2;
+    transform: rotate(0deg);
+}
+
+#child3{
+    position: relative;
+    left: -280px;
+    width: 250px;
+    height: 400px;
+    background-color: yellow;
+    transform: rotate(45deg);
+    transition: transform 0.5s;
+}
+
+#child3:hover{
+    z-index: 2;
+    transform: rotate(0deg);
+}
